@@ -31,7 +31,7 @@ Our newly deployed Cloud Security Group with active membership.
 ### Step 2: RBAC Assignment
 The final role assignment showing `Developer-Group` successfully assigned the Reader role at the Resource Group scope.
 
-![RBAC Assignment](image_12.png) 
+![RBAC Assignment](https://github.com/Techchi31/azure-iam-rbac-lab/blob/main/WhatsApp%20Image%202026-07-16%20at%2017.06.39.jpeg) 
 
 
 ---
